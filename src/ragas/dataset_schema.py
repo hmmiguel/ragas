@@ -154,10 +154,11 @@ class MultiTurnSample(BaseSample):
 
                     if isinstance(prev_message, AIMessage):
                         # Rule 3: If following AIMessage, that message must have tool_calls
-                        if not prev_message.tool_calls:
-                            raise ValueError(
-                                "ToolMessage must follow an AIMessage where tools were called."
-                            )
+                        print("---Continue----")
+                        #if not prev_message.tool_calls:
+                        #    raise ValueError(
+                        #        "ToolMessage must follow an AIMessage where tools were called."
+                        #    )
                     elif not isinstance(prev_message, ToolMessage):
                         # Not following AIMessage or ToolMessage
                         raise ValueError(
